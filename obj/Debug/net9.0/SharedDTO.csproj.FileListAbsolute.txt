@@ -1,0 +1,12 @@
+C:\Users\DeLL\source\repos\EcommerceWebsite_microservices\SharedDTO\bin\Debug\net9.0\SharedDTO.deps.json
+C:\Users\DeLL\source\repos\EcommerceWebsite_microservices\SharedDTO\bin\Debug\net9.0\SharedDTO.dll
+C:\Users\DeLL\source\repos\EcommerceWebsite_microservices\SharedDTO\bin\Debug\net9.0\SharedDTO.pdb
+C:\Users\DeLL\source\repos\EcommerceWebsite_microservices\SharedDTO\obj\Debug\net9.0\SharedDTO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DeLL\source\repos\EcommerceWebsite_microservices\SharedDTO\obj\Debug\net9.0\SharedDTO.AssemblyInfoInputs.cache
+C:\Users\DeLL\source\repos\EcommerceWebsite_microservices\SharedDTO\obj\Debug\net9.0\SharedDTO.AssemblyInfo.cs
+C:\Users\DeLL\source\repos\EcommerceWebsite_microservices\SharedDTO\obj\Debug\net9.0\SharedDTO.csproj.CoreCompileInputs.cache
+C:\Users\DeLL\source\repos\EcommerceWebsite_microservices\SharedDTO\obj\Debug\net9.0\SharedDTO.sourcelink.json
+C:\Users\DeLL\source\repos\EcommerceWebsite_microservices\SharedDTO\obj\Debug\net9.0\SharedDTO.dll
+C:\Users\DeLL\source\repos\EcommerceWebsite_microservices\SharedDTO\obj\Debug\net9.0\refint\SharedDTO.dll
+C:\Users\DeLL\source\repos\EcommerceWebsite_microservices\SharedDTO\obj\Debug\net9.0\SharedDTO.pdb
+C:\Users\DeLL\source\repos\EcommerceWebsite_microservices\SharedDTO\obj\Debug\net9.0\ref\SharedDTO.dll
